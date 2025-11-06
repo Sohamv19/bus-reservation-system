@@ -1,0 +1,41 @@
+.tabs-container {
+  background: #1f2432; /* Dark background for the tab bar */
+  border-bottom: 3px solid #161a24;
+}
+
+.tabs {
+  display: flex;
+  max-width: 1200px;
+  margin: 0 auto;
+  overflow-x: auto;
+}
+
+.tab {
+  flex: 1;
+  padding: 18px 22px;
+  border: none;
+  background: #2a3042; /* Dark, inactive tab color */
+  color: #e9edf5;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  transition: all 0.25s ease;
+  border-right: 1px solid #161a24;
+}
+
+.tab:last-child {
+  border-right: none;
+}
+
+.tab:hover {
+  background: #3c445c;
+}
+
+.tab.active {
+  background: #0f121a; /* Darker color for the active tab */
+  color: #fff;
+  box-shadow: inset 0 3px 0 #6bcf7a, 0 6px 18px rgba(0, 0, 0, 0.45);
+  transform: translateY(-2px);
+}
